@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Student Utility App</string>
+    <string name="welcome_message">Espace Étudiant ENSA</string>
+    <string name="enter_name_hint">Nom et prénom</string>
+    <string name="radio_student">Étudiant</string>
+    <string name="radio_teacher">Enseignant</string>
+    <string name="btn_enter">Entrer</string>
+    <string name="toast_welcome">Bienvenue %s</string>
+    <string name="error_name_empty">Veuillez saisir votre nom</string>
+    <string name="error_invalid_email">Email invalide</string>
+    
+    <string name="menu_title">Tableau de Bord</string>
+    <string name="btn_modules">Modules</string>
+    <string name="btn_website">Site Web</string>
+    <string name="btn_schedule">Planning</string>
+    <string name="btn_life">Vie Étudiante</string>
+    <string name="btn_about">À propos</string>
+    
+    <string name="life_title">Clubs &amp; Associations</string>
+    
+    <!-- Club Names & Detailed Descriptions -->
+    <string name="club_neurosec">Club NeuroSec</string>
+    <string name="desc_neurosec">Rejoignez l\'élite de la cybersécurité et de l\'IA. NeuroSec organise des CTFs hebdomadaires, des hackathons nationaux et des workshops sur le Machine Learning. Une opportunité unique de maîtriser les technologies de demain.</string>
+    
+    <string name="club_olympiades">Olympiades ENSA</string>
+    <string name="desc_olympiades">L\'événement sportif le plus attendu de l\'année ! Participez à des tournois de football, basket-ball, et e-sport. Un moment de partage, de compétition saine et d\'esprit d\'équipe inoubliable pour tous les ingénieurs.</string>
+    
+    <string name="club_ade">Association des Élèves (ADE)</string>
+    <string name="desc_ade">Le cœur battant de l\'école. L\'ADE représente les étudiants auprès de l\'administration, gère les événements majeurs (Forum Entreprises, Gala) et veille à l\'intégration de chaque nouvelle promotion.</string>
+    
+    <string name="club_enactus">Enactus ENSA</string>
+    <string name="desc_enactus">Changez le monde par l\'entrepreneuriat social. Enactus vous permet de concevoir des projets réels ayant un impact durable sur la communauté, tout en développant vos compétences en leadership et gestion de projet.</string>
+    
+    <string name="club_robotics">Club Robotique &amp; Mécatronique</string>
+    <string name="desc_robotics">De la conception mécanique à la programmation embarquée, le club Robotique est le laboratoire des inventeurs. Préparez-vous pour la Coupe Nationale de Robotique avec des projets innovants et techniques.</string>
+
+    <string name="creator_name">Développé par @Guissi Mohammed</string>
+    <string name="module_available_msg">Le contenu pédagogique pour le module « %s » est en cours de validation.\n\nConformément au règlement des études, les supports de cours et travaux dirigés seront accessibles sur cette plateforme 2 semaines avant la date prévue de l\'examen final.</string>
+    <string name="club_detail_msg">Détails complets sur le club %s :\n\n%s\n\nRejoignez-nous pour enrichir votre parcours académique et développer vos compétences !</string>
+
+    <string name="module_list_title">Cursus Académique</string>
+    <string name="toast_module_selected">Module sélectionné : %s</string>
+    
+    <string name="dialog_title">Information Module</string>
+    <string name="dialog_message">Student Utility App\nVersion 1.0\nDéveloppé pour le TP Android.</string>
+    <string name="dialog_close">Compris</string>
+</resources>
